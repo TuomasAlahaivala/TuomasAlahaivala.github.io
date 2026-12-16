@@ -18,6 +18,11 @@
       <a class="brand" href="#" aria-label="Tuomas Alahäivälä, alkuun">TA<span>.</span></a>
       <nav aria-label="Päänavigaatio"><a href="#kokemus">Kokemus</a><a href="#osaaminen">Osaaminen</a><a
           href="#koulutus">Koulutus</a></nav>
+      <div class="language-switch" aria-label="Kielen valinta">
+        <span aria-current="page" lang="fi">FI</span>
+        <span aria-hidden="true">/</span>
+        <a href="index-en.html" lang="en" aria-label="In English">EN</a>
+      </div>
       <a class="github" href="https://github.com/TuomasAlahaivala">GitHub <span aria-hidden="true">↗</span></a>
     </header>
     <main id="sisalto">
@@ -68,12 +73,12 @@
             <p>Kehitin ja ylläpidin Oiman verkkopalvelua, jolla hyvinvointialueet hoitavat henkilökohtaisten avustajien palkanmaksua sekä omais- ja perhehoitajien palkkioiden maksua. Kehitin uusia ominaisuuksia ja ylläpidin olemassa olevia toimintoja. Käytin palvelinpuolella PHP:tä, Symfonya ja API Platformia sekä käyttöliittymässä Reactia.</p>
             <ul>
               <li>Kehitin palkkojen korjaustoimintoja, joissa piti huomioida muutosten vaikutukset työaikakirjauksiin, palkkalaskentaan ja Tulorekisteri-ilmoituksiin.</li>
-              <li>Suunnittelin ja toteutin Tulorekisteri-integraatioihin liittyviä toiminnallisuuksia.</li>
-              <li>Kehitin palkkahallinnon liiketoimintalogiikkaa ja maksukieltojen käsittelyä.</li>
+              <li>Suunnittelin ja toteutin Tulorekisteri-integraation toimintoja osaksi palkkahallinnon prosessia.</li>
+              <li>Toteutin palkkahallinnon laskentasääntöjä, kuten maksukieltoihin liittyvää pidätyksen laskentaa.</li>
               <li>Toteutin uusia ominaisuuksia PHP-, JavaScript- ja React-teknologioilla.</li>
               <li>Ratkaisin vaativia teknisiä ongelmia ja paransin ylläpidettävyyttä.</li>
-              <li>Hyödynsin tekoälyä ohjelmistokehityksen tehostamiseen.</li>
-              <li>Yksikkö- ja integraatiotestien kirjoittaminen PHPUnitilla</li>
+              <li>Käytin Claude Codea ohjelmistokehityksen tukena.</li>
+              <li>Kirjoitin yksikkö- ja integraatiotestejä PHPUnitilla.</li>
             </ul>
             <div class="tags light">
               <span>PHP</span><span>JavaScript</span><span>React</span><span>Integraatiot</span><span>Claude Code</span>
@@ -125,7 +130,7 @@
           <article class="skill"><span class="skill-number">05</span>
             <h3>Ohjelmointikielet ja teknologiat</h3>
             <p>Java · Python · C# · Node.js</p>
-            <p>C#-sertifikaatti. Javasta, Pythonista ja C#:sta ei ole palkkatyökokemusta; Node.js liittyy omaan projektiin.</p>
+            <p>Python kurssin ryhmäprojektissa (SDMO). C#-sertifikaatti sekä omia projekteja C#:lla ja Node.js:llä.</p>
           </article>
           <article class="skill wide"><span class="skill-number">06</span>
             <h3>Työkalut ja työskentely</h3>
@@ -173,8 +178,8 @@
           <article class="project">
             <h3>Webhook-Nodejs</h3>
             <p class="project-subtitle">Discogs-webhook-palvelu</p>
-            <p>Palvelu vastaanottaa albumitunnisteita webhook-rajapinnan kautta, hakee albumitiedot Discogsista ja
-              välittää tulokset eteenpäin. PostgreSQL-tallennus, taustajonot ja automaattiset uudelleenyritykset tukevat
+            <p>Palvelu automatisoi albumitietojen haun Discogsista. Se vastaanottaa albumitunnisteen webhook-rajapinnan
+              kautta ja välittää haetut tiedot eteenpäin. PostgreSQL-tallennus, taustajonot ja automaattiset uudelleenyritykset tukevat
               tapahtumien luotettavaa käsittelyä.</p>
             <a class="project-link" href="https://github.com/TuomasAlahaivala/Webhook-Nodejs">Webhook-Nodejs GitHubissa
               <span aria-hidden="true">↗</span></a>
@@ -187,10 +192,21 @@
             <p>Yliopiston kurssin ryhmätyöprojekti jossa olin mukana. Python-pohjainen demonstraatio sensoridatan
               siirtämisestä reunayhdyskäytävän kautta pilvipalveluun. Projekti sisältää simuloidun sensorin,
               mittaustietoja välittävän yhdyskäytävän ja HTTP-palvelun sekä tilatarkistukset ja metriikkarajapinnat.</p>
+            <p>Toteutin GitHub Actionsissa automaation, joka käynnisti GPT-4:ää hyödyntävän koodikatselmoinnin
+              Git-pushien yhteydessä. Toteutin myös CycloneDX-muotoisen ohjelmistokomponenttiluettelon (SBOM).</p>
             <a class="project-link" href="https://github.com/Targo-S/SDMO">SDMO GitHubissa <span
                 aria-hidden="true">↗</span></a>
             <div class="tags light"><span>Python</span><span>Docker Compose</span><span>GitHub Actions</span></div>
           </article>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="kielitaito">
+        <div class="section-label"><span>06 /</span>
+          <h2 id="kielitaito">Kielitaito</h2>
+        </div>
+        <div class="section-body">
+          <p>Suomi – äidinkieli</p>
+          <p>Englanti – Hyvä</p>
         </div>
       </section>
     </main>
